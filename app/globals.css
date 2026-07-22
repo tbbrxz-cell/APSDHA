@@ -8,45 +8,64 @@
   }
 
   body {
-    @apply bg-[#030305] text-white antialiased leading-relaxed;
+    @apply bg-[#0A0C0A] text-white antialiased leading-relaxed;
+    font-feature-settings: "ss01", "ss02", "cv01", "cv02";
   }
 
   ::selection {
-    @apply bg-purple-500/30 text-white;
+    @apply bg-gold/30 text-charcoal;
   }
 
   h1,
   h2,
-  h3,
-  h4 {
-    @apply leading-tight tracking-tighter font-bold font-syne;
-    background: linear-gradient(to bottom, #ffffff 0%, #71717a 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
+  h3 {
+    @apply leading-[1.05] tracking-[-0.03em] font-bold font-syne;
+    color: #f5f1e6;
+  }
+
+  /* Display serif used sparingly for editorial accents — never on body */
+  .font-display-serif {
+    font-family: var(--font-fraunces), Georgia, serif;
+    font-variation-settings: "opsz" 96, "SOFT" 30;
+    letter-spacing: -0.025em;
+  }
+
+  .font-mono {
+    font-family: var(--font-jetbrains), ui-monospace, monospace;
+  }
+
+  /* Editorial pull-quote style using serif */
+  .editorial-quote {
+    @apply font-display-serif text-2xl leading-snug text-gold-light;
+    font-style: italic;
   }
 
   p {
-    @apply leading-relaxed text-zinc-400 font-inter;
+    @apply leading-relaxed text-white/65;
   }
 }
 
 @layer components {
   .section-y {
-    @apply py-16 sm:py-20 lg:py-24;
+    @apply py-16 sm:py-20 lg:py-28;
   }
 
   .text-body-muted {
-    @apply text-zinc-400;
+    @apply text-white/60;
   }
 
   .text-caption {
-    @apply text-sm text-zinc-500;
+    @apply text-sm text-white/45 tracking-tight;
+  }
+
+  /* Brand labels — uppercase tracked text in gold */
+  .eyebrow {
+    @apply text-xs font-mono uppercase tracking-[0.2em] text-gold/90;
   }
 
   .card-interactive {
     @apply transition-all duration-300 ease-out;
-    @apply hover:border-white/18 hover:shadow-[0_0_30px_rgba(255,255,255,0.08)];
+    @apply hover:border-gold/30;
   }
 
   .btn-interactive {
@@ -54,16 +73,27 @@
     @apply hover:scale-[1.02] active:scale-[0.98];
   }
 
+  /* Asymmetric editorial card — NOT the 3-equal-card AI default */
   .bento-card {
-    @apply border border-white/7 bg-white/[0.015] backdrop-blur-xl rounded-2xl;
+    @apply relative border border-white/10 bg-white/[0.012] backdrop-blur-xl rounded-2xl;
     @apply transition-all duration-300 ease-out;
-    @apply hover:border-white/18 hover:shadow-[0_0_40px_rgba(255,255,255,0.12)];
+    @apply hover:border-gold/25 hover:bg-white/[0.02];
+  }
+
+  /* Thin gold rule used as a typographic device */
+  .gold-rule {
+    @apply h-px w-12 bg-gold/60;
+  }
+
+  /* Newspaper-style text columns (for prose blocks) */
+  .prose-editorial p {
+    @apply text-white/70 leading-relaxed;
   }
 }
 
 @layer utilities {
   .glass {
-    @apply border border-white/7 bg-white/[0.015] backdrop-blur-xl rounded-2xl;
+    @apply border border-white/10 bg-white/[0.012] backdrop-blur-xl rounded-2xl;
   }
 
   .crest-stroke {
@@ -96,10 +126,24 @@
     animation: float-slow 18s ease-in-out infinite reverse;
   }
 
+  /* Brand-only orb colors (no purple) */
   .bg-blur-orb {
     @apply pointer-events-none absolute rounded-full;
-    background: radial-gradient(circle, rgba(147, 51, 234, 0.12) 0%, transparent 70%);
-    filter: blur(100px);
+    filter: blur(110px);
+  }
+  .bg-blur-orb--army {
+    background: radial-gradient(
+      circle,
+      rgba(26, 77, 46, 0.45) 0%,
+      transparent 70%
+    );
+  }
+  .bg-blur-orb--gold {
+    background: radial-gradient(
+      circle,
+      rgba(212, 175, 55, 0.18) 0%,
+      transparent 70%
+    );
   }
 
   .gen-z-neobrutalism {

@@ -59,8 +59,9 @@ export default function Footer() {
             </h3>
             <p className="text-sm leading-relaxed text-body-muted">{SITE_TAGLINE}</p>
             <p className="text-sm leading-relaxed text-white/65">
-              Nurturing leaders of tomorrow with discipline, integrity, and academic
-              excellence in the heart of DHA, Lahore.
+              Boys and girls, ages 3 to 17, on the same Askari 8 campus. Two
+              shifts, four houses, one principal. A school shaped by the
+              Pakistan Army since 1998.
             </p>
           </div>
 
@@ -126,28 +127,15 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="border-t border-white/5 px-4 py-8 text-center">
-        <div className="mb-4">
-          <div className="relative inline-flex flex-col items-center justify-center gap-2">
-            {/* Glowing visual container */}
-            <div className="relative inline-flex items-center justify-center">
-              <div className="absolute -inset-2 bg-purple-500/20 blur-xl rounded-full" />
-              <p className="text-sm sm:text-base text-gray-300 relative z-10 tracking-tight lowercase">
-                site coded by tabraiz (10 a) ──&gt; absolute cinema 🎬🔥 [bro cooked with this layout]
-              </p>
-            </div>
-            {/* Flashing neon badge */}
-            <div className="relative inline-flex items-center gap-2">
-              <span className="text-xs sm:text-sm text-gray-400 tracking-tight lowercase">
-                aura:
-              </span>
-              <span className="text-sm sm:text-base font-bold text-purple-400 animate-pulse tracking-tight" style={{ filter: "drop-shadow(0 0 10px rgba(168,85,247,0.6))" }}>
-                +999,999,999,999
-              </span>
-            </div>
-          </div>
+      <div className="border-t border-white/10 px-4 py-10">
+        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 sm:flex-row">
+          <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/40">
+            {SIGNATURE_LINE}
+          </p>
+          <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/35">
+            Askari 8, DHA · Lahore, Pakistan
+          </p>
         </div>
-        <p className="text-xs text-gray-500 sm:text-sm">{SIGNATURE_LINE}</p>
       </div>
     </footer>
   );

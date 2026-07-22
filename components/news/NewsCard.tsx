@@ -25,13 +25,13 @@ export default function NewsCard({
     >
       <Card
         className={cn(
-          "h-full overflow-hidden border-white/7 bg-white/[0.015] backdrop-blur-xl card-interactive",
-          featured && "border-purple-500/20 shadow-[0_0_30px_rgba(147,51,234,0.1)]"
+          "h-full overflow-hidden border-white/10 bg-white/[0.012] backdrop-blur-xl card-interactive",
+          featured && "border-gold/30 shadow-[0_0_30px_rgba(212,175,55,0.08)]"
         )}
       >
         <div
           className={cn(
-            "relative overflow-hidden bg-purple-500/5",
+            "relative overflow-hidden bg-army-dark/40",
             featured ? "aspect-[16/9]" : "aspect-video"
           )}
         >
@@ -48,32 +48,30 @@ export default function NewsCard({
               }
             />
           ) : (
-            <div className="flex h-full items-center justify-center bg-gradient-to-br from-purple-500/10 to-transparent">
-              <Newspaper className="h-12 w-12 text-white/10" />
+            <div className="flex h-full items-center justify-center bg-army-dark/40">
+              <Newspaper className="h-12 w-12 text-gold/15" strokeWidth={1.2} />
             </div>
           )}
-          <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#0A0C0A]/85 via-transparent to-transparent" />
           {featured && (
-            <Badge
-              className="absolute left-4 top-4 border-purple-500/40 bg-black/80 backdrop-blur-sm text-purple-300"
-            >
+            <Badge className="absolute left-4 top-4 border-gold/40 bg-[#0A0C0A]/85 backdrop-blur-sm text-gold-light">
               Featured
             </Badge>
           )}
         </div>
 
-        <CardContent className={cn("p-5", featured && "sm:p-6")}>
-          <div className="flex items-center gap-2 text-xs font-medium uppercase tracking-wider text-purple-400">
-            <Calendar className="h-3.5 w-3.5" />
+        <CardContent className={cn("p-5", featured && "sm:p-7")}>
+          <div className="flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.2em] text-gold/80">
+            <Calendar className="h-3 w-3" />
             <time dateTime={article.date}>
-              {format(new Date(article.date), "MMMM d, yyyy")}
+              {format(new Date(article.date), "d MMM yyyy")}
             </time>
           </div>
 
           <h3
             className={cn(
-              "mt-3 font-semibold leading-snug text-white transition-colors group-hover:text-purple-300 font-syne",
-              featured ? "text-xl sm:text-2xl" : "text-base sm:text-lg"
+              "mt-3 font-semibold leading-snug text-white transition-colors group-hover:text-gold-light font-syne",
+              featured ? "text-2xl sm:text-3xl" : "text-base sm:text-lg"
             )}
           >
             {article.title}
@@ -81,15 +79,15 @@ export default function NewsCard({
 
           <p
             className={cn(
-              "mt-2 text-zinc-500 font-inter",
-              featured ? "line-clamp-3 text-sm sm:text-base" : "line-clamp-3 text-sm"
+              "mt-2 text-white/60",
+              featured ? "line-clamp-3 text-base" : "line-clamp-3 text-sm"
             )}
           >
             {article.description}
           </p>
 
-          <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-purple-400 group-hover:text-purple-300 transition-colors">
-            Read more
+          <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-gold-light transition-colors">
+            Read full story
             <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
           </span>
         </CardContent>

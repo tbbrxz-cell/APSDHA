@@ -28,15 +28,17 @@ export default function Navbar() {
     <header
       className={cn(
         "sticky top-0 z-50 transition-all duration-300",
-        scrolled ? "glass shadow-soft" : "bg-transparent"
+        scrolled
+          ? "border-b border-white/10 bg-[#0A0C0A]/85 backdrop-blur-xl"
+          : "bg-transparent"
       )}
     >
       <nav className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        <Link href="/" className="group flex items-center gap-2">
-          <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-purple-500/20 text-sm font-bold text-purple-300 transition-colors group-hover:bg-purple-500/30">
+        <Link href="/" className="group flex items-center gap-2.5">
+          <span className="flex h-9 w-9 items-center justify-center rounded-md border border-gold/40 bg-army-dark/60 text-[11px] font-bold tracking-widest text-gold-light transition-colors group-hover:border-gold/70">
             APS
           </span>
-          <span className="hidden max-w-[200px] text-sm font-semibold leading-tight sm:block lg:max-w-none lg:text-base">
+          <span className="hidden max-w-[200px] text-sm font-semibold leading-tight text-white sm:block lg:max-w-none lg:text-[15px]">
             {SITE_NAME}
           </span>
         </Link>
@@ -53,10 +55,10 @@ export default function Navbar() {
                 <Link
                   href={link.href}
                   className={cn(
-                    "rounded-lg px-2.5 py-2 text-xs sm:text-sm font-medium transition-colors",
+                    "rounded-md px-2.5 py-2 text-xs font-medium transition-colors sm:text-sm",
                     isActive
-                      ? "bg-purple-500/20 text-purple-300"
-                      : "text-gray-400 hover:bg-white/5 hover:text-white"
+                      ? "text-gold-light"
+                      : "text-white/55 hover:bg-white/5 hover:text-white"
                   )}
                 >
                   {link.label}
@@ -71,23 +73,25 @@ export default function Navbar() {
             <button
               type="button"
               aria-label="Open menu"
-              className="flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 text-gray-400 transition-colors hover:border-purple-500/30 hover:text-purple-300"
+              className="flex h-10 w-10 items-center justify-center rounded-md border border-white/12 text-white/70 transition-colors hover:border-gold/40 hover:text-gold-light"
             >
               <Menu className="h-5 w-5" />
             </button>
           </Drawer.Trigger>
 
           <Drawer.Portal>
-            <Drawer.Overlay className="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm" />
-            <Drawer.Content className="fixed bottom-0 left-0 right-0 z-50 mt-24 flex max-h-[85vh] flex-col rounded-t-2xl border border-white/10 bg-charcoal-light outline-none pb-[env(safe-area-inset-bottom)]">
-              <div className="mx-auto mt-3 h-1.5 w-12 shrink-0 rounded-full bg-white/20" />
+            <Drawer.Overlay className="fixed inset-0 z-50 bg-black/70 backdrop-blur-sm" />
+            <Drawer.Content className="fixed bottom-0 left-0 right-0 z-50 mt-24 flex max-h-[85vh] flex-col rounded-t-2xl border-t border-gold/20 bg-[#0A0C0A] outline-none pb-[env(safe-area-inset-bottom)]">
+              <div className="mx-auto mt-3 h-1.5 w-12 shrink-0 rounded-full bg-gold/40" />
               <div className="flex items-center justify-between border-b border-white/10 px-6 py-4">
-                <span className="text-sm font-semibold text-purple-300">Menu</span>
+                <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-gold-light">
+                  Menu
+                </span>
                 <Drawer.Close asChild>
                   <button
                     type="button"
                     aria-label="Close menu"
-                    className="flex h-9 w-9 items-center justify-center rounded-lg text-gray-400 hover:text-purple-300"
+                    className="flex h-9 w-9 items-center justify-center rounded-md text-white/60 hover:text-gold-light"
                   >
                     <X className="h-5 w-5" />
                   </button>
@@ -105,10 +109,10 @@ export default function Navbar() {
                       <Link
                         href={link.href}
                         className={cn(
-                          "mb-1 flex rounded-xl px-4 py-3 text-base font-medium transition-colors",
+                          "mb-1 flex rounded-md px-4 py-3 text-base font-medium transition-colors",
                           isActive
-                            ? "bg-purple-500/20 text-purple-300"
-                            : "text-gray-400 hover:bg-white/5"
+                            ? "bg-army-dark/60 text-gold-light"
+                            : "text-white/70 hover:bg-white/5"
                         )}
                       >
                         {link.label}

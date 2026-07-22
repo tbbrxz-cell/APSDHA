@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter, Space_Grotesk, Syne } from "next/font/google";
+import { Fraunces, Inter, JetBrains_Mono, Syne } from "next/font/google";
 import AdminGate from "@/components/admin/AdminGate";
 import Footer from "@/components/shared/Footer";
 import Navbar from "@/components/shared/Navbar";
@@ -13,14 +13,20 @@ const inter = Inter({
   variable: "--font-inter",
 });
 
-const spaceGrotesk = Space_Grotesk({
-  subsets: ["latin"],
-  variable: "--font-space-grotesk",
-});
-
 const syne = Syne({
   subsets: ["latin"],
   variable: "--font-syne",
+});
+
+const fraunces = Fraunces({
+  subsets: ["latin"],
+  variable: "--font-fraunces",
+  axes: ["opsz", "SOFT"],
+});
+
+const jetbrains = JetBrains_Mono({
+  subsets: ["latin"],
+  variable: "--font-jetbrains",
 });
 
 export const metadata: Metadata = {
@@ -55,20 +61,26 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="dark" suppressHydrationWarning>
-      <body className={`${inter.className} ${spaceGrotesk.variable} ${syne.variable} min-h-screen antialiased bg-[#030305]`}>
+      <body
+        className={`${inter.className} ${syne.variable} ${fraunces.variable} ${jetbrains.variable} min-h-screen antialiased bg-[#0A0C0A]`}
+      >
         <Providers>
           <div className="relative flex min-h-screen flex-col overflow-x-hidden">
-            {/* Premium Multi-layered Dark Background */}
-            <div className="fixed inset-0 z-[-2] bg-[#030305]" />
-            <div className="fixed inset-0 z-[-2] opacity-40" 
-              style={{ background: "radial-gradient(circle at center, #0b0b0f 0%, #030305 100%)" }} 
+            {/* Warm charcoal-olive base — distinctly NOT a SaaS purple/indigo */}
+            <div className="fixed inset-0 z-[-2] bg-[#0A0C0A]" />
+            <div
+              className="fixed inset-0 z-[-2] opacity-90"
+              style={{
+                background:
+                  "radial-gradient(ellipse at 30% 10%, rgba(26, 77, 46, 0.16) 0%, transparent 55%), radial-gradient(ellipse at 80% 80%, rgba(212, 175, 55, 0.06) 0%, transparent 50%)",
+              }}
             />
-            
-            {/* High-end Glowing Ambient Light Orbs */}
-            <div className="bg-blur-orb left-[-5%] top-[10%] h-[500px] w-[500px] opacity-40 animate-pulse" />
-            <div className="bg-blur-orb right-[-10%] top-[40%] h-[600px] w-[600px] opacity-30 animate-float-slow" />
-            <div className="bg-blur-orb left-[15%] bottom-[5%] h-[450px] w-[450px] opacity-25 animate-float-slower" />
-            
+
+            {/* Ambient orbs in brand palette only (no purple) */}
+            <div className="bg-blur-orb bg-blur-orb--army left-[-5%] top-[10%] h-[520px] w-[520px] opacity-50 animate-pulse" />
+            <div className="bg-blur-orb bg-blur-orb--gold right-[-10%] top-[40%] h-[600px] w-[600px] opacity-35 animate-float-slow" />
+            <div className="bg-blur-orb bg-blur-orb--army left-[15%] bottom-[5%] h-[460px] w-[460px] opacity-30 animate-float-slower" />
+
             <Navbar />
             <main className="flex-1 relative z-10">{children}</main>
             <Footer />

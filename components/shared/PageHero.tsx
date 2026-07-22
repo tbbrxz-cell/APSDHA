@@ -17,7 +17,7 @@ export default function PageHero({
   return (
     <section
       className={cn(
-        "relative overflow-hidden border-b border-white/5 bg-[#030305]/50 backdrop-blur-sm",
+        "relative overflow-hidden border-b border-white/10 bg-[#0A0C0A] backdrop-blur-sm",
         className
       )}
     >
@@ -28,31 +28,33 @@ export default function PageHero({
             alt=""
             fill
             priority
-            className="object-cover opacity-40"
+            className="object-cover opacity-30"
             sizes="100vw"
           />
-          <div className="absolute inset-0 bg-black/60" />
+          <div className="absolute inset-0 bg-[#0A0C0A]/70" />
         </>
       ) : (
-        <div className="absolute inset-0 bg-gradient-to-br from-[#0b0b0f] via-transparent to-[#030305]" />
+        <div className="absolute inset-0 bg-gradient-to-br from-[#0A0C0A] via-army-dark/20 to-[#0A0C0A]" />
       )}
 
       <div
-        className="absolute inset-0 opacity-10"
+        className="absolute inset-0 opacity-60"
         style={{
           backgroundImage:
-            "radial-gradient(circle at 20% 50%, rgba(147, 51, 234, 0.2) 0%, transparent 50%), radial-gradient(circle at 80% 20%, rgba(147, 51, 234, 0.15) 0%, transparent 40%)",
+            "radial-gradient(ellipse at 15% 60%, rgba(26, 77, 46, 0.18) 0%, transparent 55%), radial-gradient(ellipse at 85% 20%, rgba(212, 175, 55, 0.08) 0%, transparent 45%)",
         }}
       />
 
-      <div className="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
+      <div className="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-28">
         <div className="max-w-3xl">
-          <div className="mb-4 h-1 w-12 rounded-full bg-purple-500/50" />
-          <h1 className="text-3xl font-bold tracking-tighter sm:text-4xl lg:text-5xl font-syne">
+          <div className="mb-5 h-px w-12 bg-gold/70" />
+          <h1 className="text-4xl font-bold leading-[1.05] tracking-tight sm:text-5xl lg:text-6xl font-syne">
             {title}
           </h1>
           {subtitle && (
-            <p className="mt-4 text-base text-zinc-500 sm:text-lg font-inter">{subtitle}</p>
+            <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/65 sm:text-lg">
+              {subtitle}
+            </p>
           )}
         </div>
       </div>
