@@ -2,7 +2,7 @@ export const SITE_NAME =
   "Army Public School Girls & Boys, DHA Lahore";
 export const SITE_TAGLINE = "Truth, Honour, Excellence";
 export const SITE_DESCRIPTION =
-  "The official site of Army Public School Girls & Boys, DHA Lahore — a K-12 institution run under the patronage of the Pakistan Army, established 1998, Askari 8.";
+  "The official site of Army Public School Girls & Boys, DHA Lahore, a K-12 institution run under the patronage of the Pakistan Army, established 1998, Askari 8.";
 
 export const SIGNATURE_LINE =
   "Made and designed with ❤️ By Tabraiz ahmed 10 A";

@@ -22,7 +22,7 @@ const stats = [
   },
   {
     value: "4",
-    label: "Houses — Iqbal, Jinnah, Sir Syed, Liaquat",
+    label: "Houses: Iqbal, Jinnah, Sir Syed, Liaquat",
     detail: "Each house fields a team in the annual inter-house championship.",
   },
 ];
@@ -32,7 +32,7 @@ export default function StatsSection() {
     <SectionWrapper className="section-y">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
-          {/* LEFT — Editorial headline (asymmetric, NOT centered) */}
+          {/* LEFT: editorial headline, asymmetric and not centered */}
           <div className="lg:col-span-5">
             <p className="eyebrow">An honest reckoning</p>
             <h2 className="mt-4 text-4xl leading-[1.05] sm:text-5xl">
@@ -45,7 +45,7 @@ export default function StatsSection() {
             </h2>
             <p className="mt-6 max-w-md text-sm leading-relaxed text-white/60 sm:text-base">
               We don't pad our figures. Below is the school, by the
-              figures — and the context that makes each one meaningful.
+              figures, and the context that makes each one meaningful.
             </p>
             <a
               href="/about"
@@ -56,7 +56,7 @@ export default function StatsSection() {
             </a>
           </div>
 
-          {/* RIGHT — Asymmetric list, not a 4-up card grid */}
+          {/* RIGHT: asymmetric list, not a 4-up card grid */}
           <div className="lg:col-span-7">
             <ul className="divide-y divide-white/10 border-y border-white/10">
               {stats.map((s, i) => (

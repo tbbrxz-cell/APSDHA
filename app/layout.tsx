@@ -66,7 +66,7 @@ export default function RootLayout({
       >
         <Providers>
           <div className="relative flex min-h-screen flex-col overflow-x-hidden">
-            {/* Warm charcoal-olive base — distinctly NOT a SaaS purple/indigo */}
+            {/* Warm charcoal-olive base, distinctly not a SaaS purple/indigo */}
             <div className="fixed inset-0 z-[-2] bg-[#0A0C0A]" />
             <div
               className="fixed inset-0 z-[-2] opacity-90"

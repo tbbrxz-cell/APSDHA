@@ -210,7 +210,7 @@ export default function AdminPasswordDialog({
                 Verifying...
               </>
             ) : locked ? (
-              `Locked — ${formatCountdown(retryAfterSec)}`
+              `Locked: ${formatCountdown(retryAfterSec)}`
             ) : (
               "Unlock Admin Panel"
             )}

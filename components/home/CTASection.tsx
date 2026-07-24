@@ -32,7 +32,7 @@ export default function CTASection() {
 
           <div className="relative grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center">
             <div className="lg:col-span-7">
-              <p className="eyebrow">Admissions · 2026–2027</p>
+              <p className="eyebrow">Admissions · 2026-2027</p>
               <h2 className="mt-4 text-4xl leading-[1.05] sm:text-5xl lg:text-6xl">
                 Walk the grounds.
                 <br />
@@ -43,7 +43,7 @@ export default function CTASection() {
               <p className="mt-5 max-w-xl text-base leading-relaxed text-white/65 sm:text-lg">
                 The next open day is a Saturday in March. You will sit in on a
                 real class, eat lunch in the mess, and leave with a paper
-                admission packet — not a sales pitch.
+                admission packet, not a sales pitch.
               </p>
             </div>
 

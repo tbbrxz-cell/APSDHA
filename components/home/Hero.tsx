@@ -53,14 +53,14 @@ export default function Hero() {
         className="relative mx-auto w-full max-w-7xl px-4 py-20 sm:px-6 sm:py-24 lg:px-8 lg:py-32"
       >
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-10">
-          {/* LEFT — Asymmetric headline column, not center-stacked */}
+          {/* LEFT: asymmetric headline column, not center-stacked */}
           <div className="lg:col-span-7">
             <motion.div
               initial={{ opacity: 0, y: 24 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
             >
-              {/* Real eyebrow label — no sparkle emoji */}
+              {/* Real eyebrow label, no sparkle emoji */}
               <div className="mb-6 flex items-center gap-3">
                 <span className="h-px w-8 bg-gold/70" />
                 <span className="font-mono text-[11px] uppercase tracking-[0.25em] text-gold/90">
@@ -81,7 +81,7 @@ export default function Hero() {
 
               <p className="mt-5 max-w-xl text-sm leading-relaxed text-white/70 sm:text-base">
                 On the grounds of Askari 8, just off Faisal Ghuman Road, our
-                students read Plato at eight and play hockey by four — because
+                students read Plato at eight and play hockey by four, because
                 a mind shaped by the army expects both rigour and movement.
               </p>
 
@@ -106,7 +106,7 @@ export default function Hero() {
             </motion.div>
           </div>
 
-          {/* RIGHT — Editorial sidebar: a real, specific school detail block */}
+          {/* RIGHT: editorial sidebar with a real, specific school detail block */}
           <motion.aside
             initial={{ opacity: 0, x: 16 }}
             animate={{ opacity: 1, x: 0 }}
@@ -151,7 +151,7 @@ export default function Hero() {
                 them by the question they ask at assembly the next morning.&rdquo;
               </p>
               <p className="mt-4 text-sm text-white/65">
-                — Brig. (Retd.) Principal, APS DHA Lahore
+                From the Principal, APS DHA Lahore
               </p>
 
               <div className="mt-10 rounded-3xl border border-white/10 bg-charcoal-light/80 p-6">

@@ -8,7 +8,7 @@ import type { CouncilMember } from "@/types/database";
 export const metadata: Metadata = createPageMetadata({
   title: "School Council",
   description:
-    "Meet the student leaders of Army Public School (APS) Girls & Boys DHA — Head Boys, Head Girls, House Captains, and Peace Keepers.",
+    "Meet the student leaders of Army Public School (APS) Girls & Boys DHA: Head Boys, Head Girls, House Captains, and Peace Keepers.",
   path: "/council",
 });
 

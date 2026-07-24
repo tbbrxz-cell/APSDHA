@@ -11,7 +11,7 @@ const features = [
     icon: Shield,
     title: "Discipline, in the original sense",
     description:
-      "The Latin root of discipline is disciplina — 'to learn.' Our morning PT, our inspections, our silent corridors aren't theatre. They teach a child to govern their own attention long before they govern a country.",
+      "The Latin root of discipline is disciplina, 'to learn.' Our morning PT, our inspections, our silent corridors aren't theatre. They teach a child to govern their own attention long before they govern a country.",
     span: "lg:col-span-7 lg:row-span-2",
     tone: "primary",
   },
@@ -31,7 +31,7 @@ const features = [
   },
   {
     icon: Trophy,
-    title: "Sport, daily — not optional",
+    title: "Sport, daily: not optional",
     description:
       "Hockey, cricket, basketball, athletics. Two double-periods a week, plus house leagues on Saturdays.",
     span: "lg:col-span-5",
@@ -57,7 +57,7 @@ export default function FeaturesSection() {
   return (
     <SectionWrapper className="section-y">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        {/* Header — left aligned, not centered */}
+        {/* Header, left aligned and not centered */}
         <div className="mb-12 grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-8">
             <p className="eyebrow">The case for APS</p>
@@ -76,7 +76,7 @@ export default function FeaturesSection() {
           </p>
         </div>
 
-        {/* Asymmetric bento grid — 12-col with intentional imbalance */}
+        {/* Asymmetric bento grid, 12-col with intentional imbalance */}
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-12 lg:auto-rows-[minmax(180px,auto)] lg:gap-5">
           {features.map((feature, i) => {
             const isPrimary = feature.tone === "primary";

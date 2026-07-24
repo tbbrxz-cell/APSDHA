@@ -73,7 +73,7 @@ export default function CouncilPreview({ members }: CouncilPreviewProps) {
           <div className="flex flex-col items-center justify-center rounded-xl border border-dashed border-white/10 py-16 text-center">
             <Users className="mb-3 h-10 w-10 text-white/30" />
             <p className="text-sm text-body-muted">
-              No cap — council leaders will appear here soon. Stay tuned 👀
+              No cap: council leaders will appear here soon. Stay tuned 👀
             </p>
           </div>
         ) : (

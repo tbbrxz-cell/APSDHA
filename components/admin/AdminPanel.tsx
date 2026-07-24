@@ -28,7 +28,7 @@ import { supabase } from "@/lib/supabase";
 import { cn, slugify, sanitizeText } from "@/lib/utils";
 
 /**
- * Secret admin panel — invisible trigger, no UI hint shown.
+ * Secret admin panel, invisible trigger, no UI hint shown.
  * Open sequence: type a → p → s → a → m (each within 2 seconds of the last).
  */
 

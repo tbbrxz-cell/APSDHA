@@ -8,7 +8,7 @@ import { Award, Eye, Target } from "lucide-react";
 
 export const metadata: Metadata = createPageMetadata({
   title: "About Us",
-  description: `Learn about the history, mission, and vision of ${SITE_NAME} — committed to ${SITE_TAGLINE}.`,
+  description: `Learn about the history, mission, and vision of ${SITE_NAME}, committed to ${SITE_TAGLINE}.`,
   path: "/about",
 });
 
@@ -49,7 +49,7 @@ export default function AboutPage() {
                 <p>
                   From the classroom to the sports field, from science fairs to
                   cultural events, APS DHA fosters holistic development. Our
-                  motto — <span className="text-gold">{SITE_TAGLINE}</span> —
+                  motto: <span className="text-gold">{SITE_TAGLINE}</span>
                   guides everything we do.
                 </p>
               </div>
@@ -61,7 +61,7 @@ export default function AboutPage() {
                 &ldquo;Education is not the filling of a pail, but the lighting
                 of a fire.&rdquo;
               </blockquote>
-              <p className="relative mt-4 text-sm text-gold">— W.B. Yeats</p>
+              <p className="relative mt-4 text-sm text-gold">By W.B. Yeats</p>
             </div>
           </div>
         </div>
@@ -88,7 +88,7 @@ export default function AboutPage() {
                 <p className="mt-3 text-sm leading-relaxed text-white/70 sm:text-base">
                   To provide a comprehensive, values-based education that
                   develops intellectual curiosity, moral character, and civic
-                  responsibility — preparing students to excel academically and
+                  responsibility, preparing students to excel academically and
                   lead with integrity in an ever-changing world.
                 </p>
               </CardContent>

@@ -23,7 +23,7 @@
     color: #f5f1e6;
   }
 
-  /* Display serif used sparingly for editorial accents — never on body */
+  /* Display serif used sparingly for editorial accents, never on body */
   .font-display-serif {
     font-family: var(--font-fraunces), Georgia, serif;
     font-variation-settings: "opsz" 96, "SOFT" 30;
@@ -58,7 +58,7 @@
     @apply text-sm text-white/45 tracking-tight;
   }
 
-  /* Brand labels — uppercase tracked text in gold */
+  /* Brand labels, uppercase tracked text in gold */
   .eyebrow {
     @apply text-xs font-mono uppercase tracking-[0.2em] text-gold/90;
   }
@@ -73,7 +73,7 @@
     @apply hover:scale-[1.02] active:scale-[0.98];
   }
 
-  /* Asymmetric editorial card — NOT the 3-equal-card AI default */
+  /* Asymmetric editorial card, not the 3-equal-card AI default */
   .bento-card {
     @apply relative border border-white/10 bg-white/[0.012] backdrop-blur-xl rounded-2xl;
     @apply transition-all duration-300 ease-out;

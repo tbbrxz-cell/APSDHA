@@ -23,22 +23,22 @@ export const metadata: Metadata = createPageMetadata({
 
 const gradeLevels = [
   {
-    level: "Primary (Class I–V)",
+    level: "Primary (Class I-V)",
     description:
       "Foundation years focused on literacy, numeracy, creativity, and social skills in a caring environment.",
   },
   {
-    level: "Middle (Class VI–VIII)",
+    level: "Middle (Class VI-VIII)",
     description:
       "Broadening horizons with subject specialization, critical thinking, and introduction to co-curricular activities.",
   },
   {
-    level: "Secondary (Class IX–X)",
+    level: "Secondary (Class IX-X)",
     description:
       "Rigorous preparation for board examinations with emphasis on conceptual understanding and exam technique.",
   },
   {
-    level: "Higher Secondary (Class XI–XII)",
+    level: "Higher Secondary (Class XI-XII)",
     description:
       "Advanced studies in Science, Commerce, and Humanities streams with career counseling and university prep.",
   },

@@ -28,7 +28,7 @@ export default function AdmissionsPage() {
     <>
       <PageHero
         title="Admissions"
-        subtitle="Join the APS DHA community — where we combine discipline with strong academic standards to help every student succeed."
+        subtitle="Join the APS DHA community, where we combine discipline with strong academic standards to help every student succeed."
       />
 
       <SectionWrapper className="py-12 sm:py-16">
@@ -85,7 +85,7 @@ export default function AdmissionsPage() {
                 </h3>
                 <p className="mt-3 text-sm text-white/65 leading-relaxed mb-8">
                   Submit your details and our admissions office will respond
-                  within 2–3 working days.
+                  within 2-3 working days.
                 </p>
                 <InquiryForm />
               </CardContent>

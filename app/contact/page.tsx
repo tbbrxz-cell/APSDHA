@@ -32,7 +32,7 @@ const contactInfo = [
   {
     icon: Clock,
     label: "Office Hours",
-    value: "Mon – Fri: 7:30 AM – 2:00 PM",
+    value: "Mon - Fri: 7:30 AM - 2:00 PM",
   },
 ];
 
