@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
@@ -35,8 +36,15 @@ export default function Navbar() {
     >
       <nav className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <Link href="/" className="group flex items-center gap-2.5">
-          <span className="flex h-9 w-9 items-center justify-center rounded-md border border-gold/40 bg-army-dark/60 text-[11px] font-bold tracking-widest text-gold-light transition-colors group-hover:border-gold/70">
-            APS
+          <span className="flex h-10 w-10 items-center justify-center overflow-hidden rounded-md border border-gold/40 bg-white p-0.5 transition-colors group-hover:border-gold/70">
+            <Image
+              src="/images/apsacs-black.png"
+              alt="Army Public Schools and Colleges System crest"
+              width={44}
+              height={44}
+              className="h-full w-full object-contain"
+              priority
+            />
           </span>
           <span className="hidden max-w-[200px] text-sm font-semibold leading-tight text-white sm:block lg:max-w-none lg:text-[15px]">
             {SITE_NAME}

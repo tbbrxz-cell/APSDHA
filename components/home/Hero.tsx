@@ -117,6 +117,20 @@ export default function Hero() {
               style={{ y: yQuote }}
               className="glass border border-gold/20 bg-white/[0.06] p-8 shadow-glow-gold"
             >
+              <div className="mb-6 flex items-center gap-4">
+                <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-white p-1">
+                  <Image
+                    src="/images/apsacs-black.png"
+                    alt="Army Public Schools and Colleges System crest"
+                    width={56}
+                    height={56}
+                    className="h-full w-full object-contain"
+                  />
+                </div>
+                <p className="max-w-[16rem] text-[10px] font-medium uppercase tracking-[0.18em] text-white/55">
+                  Army Public Schools and Colleges System
+                </p>
+              </div>
               <div className="mb-6 flex items-center gap-3">
                 <span className="h-px w-10 bg-gold/70" />
                 <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-gold/80">
